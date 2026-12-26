@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENARA — Tropical Architecture Studio</title>
+<meta name="description" content="Explore SENARA’s tropical homes and retreats, discover Villa Aruna in 3D, and prepare a brief for your own project.">
+<meta property="og:site_name" content="SENARA">
+<meta property="og:type" content="website">
+
+<meta name="theme-color" content="#1b241f">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/mark.svg">
+<link rel="preload" as="font" type="font/ttf" crossorigin href="/assets/serif.ttf">
+<meta property="og:title" content="SENARA — Tropical Architecture Studio">
+<meta property="og:description" content="Explore SENARA’s tropical homes and retreats, discover Villa Aruna in 3D, and prepare a brief for your own project.">
+<meta property="og:image" content="/assets/aruna.webp">
+<link rel="alternate" hreflang="en" href="/en/"><link rel="alternate" hreflang="id" href="/id/"><link rel="alternate" hreflang="ar" href="/ar/"><link rel="alternate" hreflang="x-default" href="/en/">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/main.js"></script>
+</head>
+<body data-page="home" data-email="" data-whatsapp="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="logo" lang="en" dir="ltr" href="/en/">SENARA</a>
+  <nav id="nav" aria-label="Menu"><a href="/en/#model" >Explore in 3D</a><a href="/en/#projects" >Projects</a><a href="/en/studio/" >Studio</a><a href="/en/#journal" >Journal</a><a href="/en/contact/" >Contact</a><button type="button" class="nav-brief" data-brief>Start a project</button></nav>
+  <div class="header-actions">
+    <div class="languages" role="group" aria-label="Language"><a href="/en/" lang="en" hreflang="en" aria-label="EN · English" aria-current="page">EN</a><a href="/id/" lang="id" hreflang="id" aria-label="ID · Indonesia" >ID</a><a href="/ar/" lang="ar" hreflang="ar" aria-label="ع · العربية" >ع</a></div>
+    <button type="button" class="link header-brief" data-brief>Start a project</button>
+    <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="scenes">
+      <img src="/assets/aruna.webp" alt="Villa Aruna under warm light beside its reflecting pool" class="active" fetchpriority="high"><img src="/assets/canopy.webp" alt="A timber retreat above a cloud forest" loading="lazy" fetchpriority="low" aria-hidden="true"><img src="/assets/sela.webp" alt="Limestone arches overlooking the sea" loading="lazy" fetchpriority="low" aria-hidden="true">
+    </div>
+    <div class="intro">
+      <div class="eyebrow">Architecture studio · Indonesia</div>
+      <h1 id="hero-title">Between light<br>and <i>land.</i></h1>
+      <a href="#model" class="explore"><span class="circle" aria-hidden="true">↓</span> Explore in 3D</a>
+    </div>
+    <div class="controls">
+      <div class="steps">
+        <button type="button" class="circle" id="prev" aria-label="Sela Residence"><span aria-hidden="true">←</span></button>
+        <button type="button" class="circle" id="next" aria-label="Canopy House"><span aria-hidden="true">→</span></button>
+      </div>
+      <a id="featured" href="#model" aria-live="polite"><span><b>Villa Aruna</b><small>Ubud, Bali</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section id="model" aria-labelledby="model-title">
+    <div class="viewport">
+      <img src="/assets/aruna-model.webp" alt="Conceptual 3D model of Villa Aruna" class="model-poster" loading="lazy">
+      <canvas tabindex="0" aria-label="Conceptual 3D model of Villa Aruna" aria-describedby="guide" hidden></canvas>
+    </div>
+    <div class="model-top">
+      <div><h2 id="model-title">Villa Aruna</h2>
+        <a class="link" href="/en/projects/villa-aruna/#rooms">Explore the rooms <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="view-actions">
+      <button type="button" id="tour" hidden aria-pressed="false"><span aria-hidden="true"></span><bdi>Play tour</bdi></button>
+      <button type="button" class="circle" id="fullscreen" aria-label="Full screen" title="Full screen" aria-pressed="false">
+        <span class="expand-icon" aria-hidden="true"></span>
+      </button></div>
+    </div>
+    <p id="model-status" role="status"></p>
+    <div class="camera-controls" hidden>
+      <button type="button" class="circle" data-view="zoomIn" aria-label="Zoom in" title="Zoom in"><span aria-hidden="true">+</span></button><button type="button" class="circle" data-view="zoomOut" aria-label="Zoom out" title="Zoom out"><span aria-hidden="true">−</span></button>
+      <button type="button" class="circle" data-view="orbit" aria-label="Rotate" title="Rotate"><span aria-hidden="true">↻</span></button><button type="button" class="circle" data-view="reset" aria-label="Reset view" title="Reset view"><span aria-hidden="true">⌂</span></button>
+    </div>
+    <div class="model-bottom">
+      <div class="model-controls" hidden>
+        <p id="guide">Drag to rotate · Scroll or pinch to zoom · Double-click to focus</p>
+        <div class="dock">
+          <label>View<select id="camera"><option value="0" selected>Overview</option><option value="1" >Aerial</option><option value="2" >Entrance</option><option value="3" >Living room</option><option value="4" >Terrace</option><option value="5" >Courtyard</option><option value="6" >Poolside</option><option value="7" >Floor plan</option></select></label>
+          <label>Time of day<select id="light"><option value="0" >Dawn</option><option value="1" >Morning</option><option value="2" >Midday</option><option value="3" selected>Golden hour</option><option value="4" >Dusk</option><option value="5" >Night</option></select></label>
+          <button type="button" id="customize" aria-expanded="false" aria-controls="settings">Customize<span aria-hidden="true">＋</span></button>
+        </div>
+      </div>
+      <a class="next-projects" href="#projects">Projects ↓</a>
+    </div>
+    <aside id="settings" aria-labelledby="settings-title" hidden>
+      <div class="panel-head"><h3 id="settings-title">Customize</h3><button type="button" class="circle" id="hide-settings" aria-label="Close">×</button></div>
+      <label>Construction stages<select id="stage"><option value="0" >Site</option><option value="1" >Foundation</option><option value="2" >Structure</option><option value="3" >Shelter</option><option value="4" selected>Completed</option></select></label>
+      <p id="stage-note"></p>
+      <div class="assembly"><button type="button" class="toggle" data-view="roof" aria-pressed="false">Lift roof</button><button type="button" class="toggle" data-view="layers" aria-pressed="false">Separate layers</button><button type="button" class="toggle" data-view="plan" aria-pressed="false">Top view</button></div>
+      <fieldset><legend>Wall finish</legend>
+        <label><input type="radio" name="finish" value="0" checked>
+          <span class="swatch finish-0"></span>Warm limestone</label><label><input type="radio" name="finish" value="1" >
+          <span class="swatch finish-1"></span>Volcanic stone</label><label><input type="radio" name="finish" value="2" >
+          <span class="swatch finish-2"></span>Earth plaster</label>
+      </fieldset><fieldset><legend>Wood</legend>
+        <label><input type="radio" name="wood" value="0" checked>
+          <span class="swatch wood-0"></span>Teak</label><label><input type="radio" name="wood" value="1" >
+          <span class="swatch wood-1"></span>Walnut</label><label><input type="radio" name="wood" value="2" >
+          <span class="swatch wood-2"></span>Oak</label>
+      </fieldset><fieldset><legend>Floor</legend>
+        <label><input type="radio" name="floor" value="0" checked>
+          <span class="swatch floor-0"></span>Timber</label><label><input type="radio" name="floor" value="1" >
+          <span class="swatch floor-1"></span>Concrete</label><label><input type="radio" name="floor" value="2" >
+          <span class="swatch floor-2"></span>Natural stone</label>
+      </fieldset>
+      <button type="button" class="dark" data-brief data-aruna>Start a project<span class="arrow" aria-hidden="true">↗</span></button>
+    </aside>
+  </section>
+  <section id="projects" class="pad"><div class="project-heading"><h2>Selected <i>projects</i></h2>
+    <a class="link" href="/en/projects/villa-aruna/">Villa Aruna <span class="arrow" aria-hidden="true">↗</span></a></div>
+    <div class="grid"><a href="/en/projects/canopy-house/">
+    <div class="crop"><img src="/assets/canopy.webp" alt="A timber retreat above a cloud forest" loading="lazy"></div>
+    <span>Canopy House <span class="arrow" aria-hidden="true">↗</span></span><small>Kaliurang, Yogyakarta · Retreat</small>
+  </a><a href="/en/projects/sela-residence/">
+    <div class="crop"><img src="/assets/sela.webp" alt="Limestone arches overlooking the sea" loading="lazy"></div>
+    <span>Sela Residence <span class="arrow" aria-hidden="true">↗</span></span><small>Kuta, Lombok · Private residence</small>
+  </a></div>
+  </section>
+  <section class="pad" id="studio"><img src="/assets/room1.webp" alt="Terrace" loading="lazy">
+    <div><div class="eyebrow">Studio</div><h2>The landscape<br>comes <i>first.</i></h2>
+    <p>At SENARA, we design homes, villas and small retreats across Indonesia. We start with the way you live and the character of your land.</p><p>Every project begins with a walk through the site. We trace the afternoon shade, listen for running water and mark the trees that will stay.</p><a class="link" href="/en/studio/">Meet the studio <span class="arrow" aria-hidden="true">↗</span></a></div>
+  </section>
+  <section id="journal" class="pad"><h2>Field <i>notes</i></h2>
+    <details><summary>Designing a room around the rain</summary><p>At Villa Aruna, a deep roof shelters the living room. Beyond the terrace, rain draws a moving line between the timber floor and the pool.</p></details><details><summary>What a window leaves out</summary><p>In Canopy House, the rafters frame the forest ridge. Stand up and a more distant ridge appears through the mist.</p></details>
+  </section>
+</main>
+<footer><a class="logo" href="/en/">SENARA</a><span>Architecture & interiors · Indonesia</span><a class="link" href="/en/contact/">Contact</a><button type="button" class="link" data-brief>Start a project<span class="arrow" aria-hidden="true">↗</span></button></footer>
+<dialog id="modal" class="brief" aria-labelledby="brief-title"><button type="button" id="close" aria-label="Close">×</button><div id="content"></div></dialog>
+</body></html>

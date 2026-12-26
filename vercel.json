@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "npm run publish:static",
+  "outputDirectory": "dist",
+  "trailingSlash": true
+}

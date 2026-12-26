@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENARA — Studio Arsitektur Tropis</title>
+<meta name="description" content="Studio arsitektur dan interior di Indonesia. Jelajahi Villa Aruna dalam 3D, lihat karya SENARA, dan siapkan rencana proyek Anda.">
+<meta property="og:site_name" content="SENARA">
+<meta property="og:type" content="website">
+
+<meta name="theme-color" content="#1b241f">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/mark.svg">
+<link rel="preload" as="font" type="font/ttf" crossorigin href="/assets/serif.ttf">
+<meta property="og:title" content="SENARA — Studio Arsitektur Tropis">
+<meta property="og:description" content="Studio arsitektur dan interior di Indonesia. Jelajahi Villa Aruna dalam 3D, lihat karya SENARA, dan siapkan rencana proyek Anda.">
+<meta property="og:image" content="/assets/aruna.webp">
+<link rel="alternate" hreflang="en" href="/en/"><link rel="alternate" hreflang="id" href="/id/"><link rel="alternate" hreflang="ar" href="/ar/"><link rel="alternate" hreflang="x-default" href="/en/">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/main.js"></script>
+</head>
+<body data-page="home" data-email="" data-whatsapp="">
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="site-header">
+  <a class="logo" lang="en" dir="ltr" href="/id/">SENARA</a>
+  <nav id="nav" aria-label="Menu"><a href="/id/#model" >Jelajahi 3D</a><a href="/id/#projects" >Proyek</a><a href="/id/studio/" >Studio</a><a href="/id/#journal" >Jurnal</a><a href="/id/contact/" >Kontak</a><button type="button" class="nav-brief" data-brief>Mulai proyek</button></nav>
+  <div class="header-actions">
+    <div class="languages" role="group" aria-label="Bahasa"><a href="/en/" lang="en" hreflang="en" aria-label="EN · English" >EN</a><a href="/id/" lang="id" hreflang="id" aria-label="ID · Indonesia" aria-current="page">ID</a><a href="/ar/" lang="ar" hreflang="ar" aria-label="ع · العربية" >ع</a></div>
+    <button type="button" class="link header-brief" data-brief>Mulai proyek</button>
+    <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="scenes">
+      <img src="/assets/aruna.webp" alt="Villa Aruna di bawah cahaya hangat di tepi kolam" class="active" fetchpriority="high"><img src="/assets/canopy.webp" alt="Rumah kayu di atas hutan berkabut" loading="lazy" fetchpriority="low" aria-hidden="true"><img src="/assets/sela.webp" alt="Lengkung batu kapur dengan pemandangan laut" loading="lazy" fetchpriority="low" aria-hidden="true">
+    </div>
+    <div class="intro">
+      <div class="eyebrow">Studio arsitektur · Indonesia</div>
+      <h1 id="hero-title">Di antara cahaya<br>dan <i>bumi.</i></h1>
+      <a href="#model" class="explore"><span class="circle" aria-hidden="true">↓</span> Jelajahi 3D</a>
+    </div>
+    <div class="controls">
+      <div class="steps">
+        <button type="button" class="circle" id="prev" aria-label="Sela Residence"><span aria-hidden="true">←</span></button>
+        <button type="button" class="circle" id="next" aria-label="Canopy House"><span aria-hidden="true">→</span></button>
+      </div>
+      <a id="featured" href="#model" aria-live="polite"><span><b>Villa Aruna</b><small>Ubud, Bali</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section id="model" aria-labelledby="model-title">
+    <div class="viewport">
+      <img src="/assets/aruna-model.webp" alt="Maket konseptual 3D Villa Aruna" class="model-poster" loading="lazy">
+      <canvas tabindex="0" aria-label="Maket konseptual 3D Villa Aruna" aria-describedby="guide" hidden></canvas>
+    </div>
+    <div class="model-top">
+      <div><h2 id="model-title">Villa Aruna</h2>
+        <a class="link" href="/id/projects/villa-aruna/#rooms">Jelajahi ruang <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="view-actions">
+      <button type="button" id="tour" hidden aria-pressed="false"><span aria-hidden="true"></span><bdi>Putar tur</bdi></button>
+      <button type="button" class="circle" id="fullscreen" aria-label="Layar penuh" title="Layar penuh" aria-pressed="false">
+        <span class="expand-icon" aria-hidden="true"></span>
+      </button></div>
+    </div>
+    <p id="model-status" role="status"></p>
+    <div class="camera-controls" hidden>
+      <button type="button" class="circle" data-view="zoomIn" aria-label="Perbesar" title="Perbesar"><span aria-hidden="true">+</span></button><button type="button" class="circle" data-view="zoomOut" aria-label="Perkecil" title="Perkecil"><span aria-hidden="true">−</span></button>
+      <button type="button" class="circle" data-view="orbit" aria-label="Putar" title="Putar"><span aria-hidden="true">↻</span></button><button type="button" class="circle" data-view="reset" aria-label="Atur ulang" title="Atur ulang"><span aria-hidden="true">⌂</span></button>
+    </div>
+    <div class="model-bottom">
+      <div class="model-controls" hidden>
+        <p id="guide">Geser untuk memutar · Gulir atau cubit untuk zoom · Klik dua kali untuk fokus</p>
+        <div class="dock">
+          <label>Sudut pandang<select id="camera"><option value="0" selected>Tampilan awal</option><option value="1" >Dari udara</option><option value="2" >Pintu masuk</option><option value="3" >Ruang tamu</option><option value="4" >Teras</option><option value="5" >Halaman dalam</option><option value="6" >Tepi kolam</option><option value="7" >Denah</option></select></label>
+          <label>Waktu<select id="light"><option value="0" >Fajar</option><option value="1" >Pagi</option><option value="2" >Tengah hari</option><option value="3" selected>Sore</option><option value="4" >Senja</option><option value="5" >Malam</option></select></label>
+          <button type="button" id="customize" aria-expanded="false" aria-controls="settings">Sesuaikan<span aria-hidden="true">＋</span></button>
+        </div>
+      </div>
+      <a class="next-projects" href="#projects">Proyek ↓</a>
+    </div>
+    <aside id="settings" aria-labelledby="settings-title" hidden>
+      <div class="panel-head"><h3 id="settings-title">Sesuaikan</h3><button type="button" class="circle" id="hide-settings" aria-label="Tutup">×</button></div>
+      <label>Tahap konstruksi<select id="stage"><option value="0" >Tapak</option><option value="1" >Fondasi</option><option value="2" >Struktur</option><option value="3" >Atap</option><option value="4" selected>Selesai</option></select></label>
+      <p id="stage-note"></p>
+      <div class="assembly"><button type="button" class="toggle" data-view="roof" aria-pressed="false">Angkat atap</button><button type="button" class="toggle" data-view="layers" aria-pressed="false">Pisahkan lapisan</button><button type="button" class="toggle" data-view="plan" aria-pressed="false">Tampak atas</button></div>
+      <fieldset><legend>Material dinding</legend>
+        <label><input type="radio" name="finish" value="0" checked>
+          <span class="swatch finish-0"></span>Batu kapur hangat</label><label><input type="radio" name="finish" value="1" >
+          <span class="swatch finish-1"></span>Batu vulkanik</label><label><input type="radio" name="finish" value="2" >
+          <span class="swatch finish-2"></span>Plester tanah</label>
+      </fieldset><fieldset><legend>Kayu</legend>
+        <label><input type="radio" name="wood" value="0" checked>
+          <span class="swatch wood-0"></span>Jati</label><label><input type="radio" name="wood" value="1" >
+          <span class="swatch wood-1"></span>Walnut</label><label><input type="radio" name="wood" value="2" >
+          <span class="swatch wood-2"></span>Ek</label>
+      </fieldset><fieldset><legend>Lantai</legend>
+        <label><input type="radio" name="floor" value="0" checked>
+          <span class="swatch floor-0"></span>Kayu</label><label><input type="radio" name="floor" value="1" >
+          <span class="swatch floor-1"></span>Beton</label><label><input type="radio" name="floor" value="2" >
+          <span class="swatch floor-2"></span>Batu alam</label>
+      </fieldset>
+      <button type="button" class="dark" data-brief data-aruna>Mulai proyek<span class="arrow" aria-hidden="true">↗</span></button>
+    </aside>
+  </section>
+  <section id="projects" class="pad"><div class="project-heading"><h2>Pilihan <i>proyek</i></h2>
+    <a class="link" href="/id/projects/villa-aruna/">Villa Aruna <span class="arrow" aria-hidden="true">↗</span></a></div>
+    <div class="grid"><a href="/id/projects/canopy-house/">
+    <div class="crop"><img src="/assets/canopy.webp" alt="Rumah kayu di atas hutan berkabut" loading="lazy"></div>
+    <span>Canopy House <span class="arrow" aria-hidden="true">↗</span></span><small>Kaliurang, Yogyakarta · Rumah peristirahatan</small>
+  </a><a href="/id/projects/sela-residence/">
+    <div class="crop"><img src="/assets/sela.webp" alt="Lengkung batu kapur dengan pemandangan laut" loading="lazy"></div>
+    <span>Sela Residence <span class="arrow" aria-hidden="true">↗</span></span><small>Kuta, Lombok · Hunian pribadi</small>
+  </a></div>
+  </section>
+  <section class="pad" id="studio"><img src="/assets/room1.webp" alt="Teras" loading="lazy">
+    <div><div class="eyebrow">Studio</div><h2>Berawal<br>dari <i>lanskap.</i></h2>
+    <p>Di SENARA, kami merancang rumah, vila, dan penginapan di berbagai wilayah Indonesia. Cara Anda menjalani hari dan karakter lahan menjadi titik awal rancangan kami.</p><p>Setiap rancangan berawal dari berjalan kaki menyusuri tapak. Kami mengikuti bayangan sore, mendengarkan aliran air, dan menandai pohon yang akan dipertahankan.</p><a class="link" href="/id/studio/">Kenali studio <span class="arrow" aria-hidden="true">↗</span></a></div>
+  </section>
+  <section id="journal" class="pad"><h2>Catatan <i>lapangan</i></h2>
+    <details><summary>Merancang ruang untuk menikmati hujan</summary><p>Atap Villa Aruna menaungi ruang tamu. Dari teras, hujan terlihat membentuk garis yang bergerak di antara lantai kayu dan kolam.</p></details><details><summary>Pemandangan yang dibingkai jendela</summary><p>Balok atap Canopy House membingkai punggung hutan. Dari posisi berdiri, punggung bukit yang lebih jauh tampak di balik kabut.</p></details>
+  </section>
+</main>
+<footer><a class="logo" href="/id/">SENARA</a><span>Arsitektur dan interior · Indonesia</span><a class="link" href="/id/contact/">Kontak</a><button type="button" class="link" data-brief>Mulai proyek<span class="arrow" aria-hidden="true">↗</span></button></footer>
+<dialog id="modal" class="brief" aria-labelledby="brief-title"><button type="button" id="close" aria-label="Tutup">×</button><div id="content"></div></dialog>
+</body></html>

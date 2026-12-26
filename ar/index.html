@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENARA — استوديو للعمارة الاستوائية</title>
+<meta name="description" content="استكشف تصاميم سينارا الاستوائية وتجول في نموذج فيلا أرونا ثلاثي الأبعاد وأعدّ موجز مشروعك.">
+<meta property="og:site_name" content="SENARA">
+<meta property="og:type" content="website">
+
+<meta name="theme-color" content="#1b241f">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/mark.svg">
+<link rel="preload" as="font" type="font/ttf" crossorigin href="/assets/arabic-display.ttf">
+<meta property="og:title" content="SENARA — استوديو للعمارة الاستوائية">
+<meta property="og:description" content="استكشف تصاميم سينارا الاستوائية وتجول في نموذج فيلا أرونا ثلاثي الأبعاد وأعدّ موجز مشروعك.">
+<meta property="og:image" content="/assets/aruna.webp">
+<link rel="alternate" hreflang="en" href="/en/"><link rel="alternate" hreflang="id" href="/id/"><link rel="alternate" hreflang="ar" href="/ar/"><link rel="alternate" hreflang="x-default" href="/en/">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/main.js"></script>
+</head>
+<body data-page="home" data-email="" data-whatsapp="">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header class="site-header">
+  <a class="logo" lang="en" dir="ltr" href="/ar/">SENARA</a>
+  <nav id="nav" aria-label="القائمة"><a href="/ar/#model" >جولة ثلاثية الأبعاد</a><a href="/ar/#projects" >المشاريع</a><a href="/ar/studio/" >الاستوديو</a><a href="/ar/#journal" >المجلة</a><a href="/ar/contact/" >تواصل معنا</a><button type="button" class="nav-brief" data-brief>ابدأ مشروعك</button></nav>
+  <div class="header-actions">
+    <div class="languages" role="group" aria-label="اللغة"><a href="/en/" lang="en" hreflang="en" aria-label="EN · English" >EN</a><a href="/id/" lang="id" hreflang="id" aria-label="ID · Indonesia" >ID</a><a href="/ar/" lang="ar" hreflang="ar" aria-label="ع · العربية" aria-current="page">ع</a></div>
+    <button type="button" class="link header-brief" data-brief>ابدأ مشروعك</button>
+    <button id="menu" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="scenes">
+      <img src="/assets/aruna.webp" alt="فيلا أرونا بضوء دافئ إلى جانب المسبح" class="active" fetchpriority="high"><img src="/assets/canopy.webp" alt="ملاذ خشبي فوق غابة يلفها الضباب" loading="lazy" fetchpriority="low" aria-hidden="true"><img src="/assets/sela.webp" alt="أقواس من الحجر الجيري تطل على البحر" loading="lazy" fetchpriority="low" aria-hidden="true">
+    </div>
+    <div class="intro">
+      <div class="eyebrow">استوديو معماري · إندونيسيا</div>
+      <h1 id="hero-title">بين الضوء<br>و<i>الأرض.</i></h1>
+      <a href="#model" class="explore"><span class="circle" aria-hidden="true">↓</span> جولة ثلاثية الأبعاد</a>
+    </div>
+    <div class="controls">
+      <div class="steps">
+        <button type="button" class="circle" id="prev" aria-label="سيلا ريزيدنس"><span aria-hidden="true">←</span></button>
+        <button type="button" class="circle" id="next" aria-label="كانوبي هاوس"><span aria-hidden="true">→</span></button>
+      </div>
+      <a id="featured" href="#model" aria-live="polite"><span><b>فيلا أرونا</b><small>أوبود، بالي</small></span><span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section id="model" aria-labelledby="model-title">
+    <div class="viewport">
+      <img src="/assets/aruna-model.webp" alt="نموذج تصوري ثلاثي الأبعاد لفيلا أرونا" class="model-poster" loading="lazy">
+      <canvas tabindex="0" aria-label="نموذج تصوري ثلاثي الأبعاد لفيلا أرونا" aria-describedby="guide" hidden></canvas>
+    </div>
+    <div class="model-top">
+      <div><h2 id="model-title">فيلا أرونا</h2>
+        <a class="link" href="/ar/projects/villa-aruna/#rooms">استكشف الغرف <span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="view-actions">
+      <button type="button" id="tour" hidden aria-pressed="false"><span aria-hidden="true"></span><bdi>بدء الجولة</bdi></button>
+      <button type="button" class="circle" id="fullscreen" aria-label="ملء الشاشة" title="ملء الشاشة" aria-pressed="false">
+        <span class="expand-icon" aria-hidden="true"></span>
+      </button></div>
+    </div>
+    <p id="model-status" role="status"></p>
+    <div class="camera-controls" hidden>
+      <button type="button" class="circle" data-view="zoomIn" aria-label="تكبير" title="تكبير"><span aria-hidden="true">+</span></button><button type="button" class="circle" data-view="zoomOut" aria-label="تصغير" title="تصغير"><span aria-hidden="true">−</span></button>
+      <button type="button" class="circle" data-view="orbit" aria-label="تدوير" title="تدوير"><span aria-hidden="true">↻</span></button><button type="button" class="circle" data-view="reset" aria-label="إعادة ضبط" title="إعادة ضبط"><span aria-hidden="true">⌂</span></button>
+    </div>
+    <div class="model-bottom">
+      <div class="model-controls" hidden>
+        <p id="guide">اسحب للتدوير · مرّر أو استخدم إصبعين للتكبير · انقر مرتين للتركيز</p>
+        <div class="dock">
+          <label>زاوية الرؤية<select id="camera"><option value="0" selected>نظرة عامة</option><option value="1" >من الجو</option><option value="2" >المدخل</option><option value="3" >غرفة المعيشة</option><option value="4" >الشرفة</option><option value="5" >الفناء</option><option value="6" >جانب المسبح</option><option value="7" >المخطط</option></select></label>
+          <label>وقت اليوم<select id="light"><option value="0" >الفجر</option><option value="1" >الصباح</option><option value="2" >الظهيرة</option><option value="3" selected>الساعة الذهبية</option><option value="4" >الغسق</option><option value="5" >الليل</option></select></label>
+          <button type="button" id="customize" aria-expanded="false" aria-controls="settings">تخصيص<span aria-hidden="true">＋</span></button>
+        </div>
+      </div>
+      <a class="next-projects" href="#projects">المشاريع ↓</a>
+    </div>
+    <aside id="settings" aria-labelledby="settings-title" hidden>
+      <div class="panel-head"><h3 id="settings-title">تخصيص</h3><button type="button" class="circle" id="hide-settings" aria-label="إغلاق">×</button></div>
+      <label>مراحل البناء<select id="stage"><option value="0" >الموقع</option><option value="1" >الأساس</option><option value="2" >الهيكل</option><option value="3" >السقف</option><option value="4" selected>المبنى المكتمل</option></select></label>
+      <p id="stage-note"></p>
+      <div class="assembly"><button type="button" class="toggle" data-view="roof" aria-pressed="false">رفع السقف</button><button type="button" class="toggle" data-view="layers" aria-pressed="false">فصل الطبقات</button><button type="button" class="toggle" data-view="plan" aria-pressed="false">منظر علوي</button></div>
+      <fieldset><legend>تشطيب الجدران</legend>
+        <label><input type="radio" name="finish" value="0" checked>
+          <span class="swatch finish-0"></span>حجر جيري دافئ</label><label><input type="radio" name="finish" value="1" >
+          <span class="swatch finish-1"></span>حجر بركاني</label><label><input type="radio" name="finish" value="2" >
+          <span class="swatch finish-2"></span>لياسة طينية</label>
+      </fieldset><fieldset><legend>الخشب</legend>
+        <label><input type="radio" name="wood" value="0" checked>
+          <span class="swatch wood-0"></span>الساج</label><label><input type="radio" name="wood" value="1" >
+          <span class="swatch wood-1"></span>الجوز</label><label><input type="radio" name="wood" value="2" >
+          <span class="swatch wood-2"></span>البلوط</label>
+      </fieldset><fieldset><legend>الأرضية</legend>
+        <label><input type="radio" name="floor" value="0" checked>
+          <span class="swatch floor-0"></span>خشب</label><label><input type="radio" name="floor" value="1" >
+          <span class="swatch floor-1"></span>خرسانة</label><label><input type="radio" name="floor" value="2" >
+          <span class="swatch floor-2"></span>حجر طبيعي</label>
+      </fieldset>
+      <button type="button" class="dark" data-brief data-aruna>ابدأ مشروعك<span class="arrow" aria-hidden="true">↗</span></button>
+    </aside>
+  </section>
+  <section id="projects" class="pad"><div class="project-heading"><h2>مشاريع <i>مختارة</i></h2>
+    <a class="link" href="/ar/projects/villa-aruna/">فيلا أرونا <span class="arrow" aria-hidden="true">↗</span></a></div>
+    <div class="grid"><a href="/ar/projects/canopy-house/">
+    <div class="crop"><img src="/assets/canopy.webp" alt="ملاذ خشبي فوق غابة يلفها الضباب" loading="lazy"></div>
+    <span>كانوبي هاوس <span class="arrow" aria-hidden="true">↗</span></span><small>كاليورانغ، يوغياكارتا · منتجع</small>
+  </a><a href="/ar/projects/sela-residence/">
+    <div class="crop"><img src="/assets/sela.webp" alt="أقواس من الحجر الجيري تطل على البحر" loading="lazy"></div>
+    <span>سيلا ريزيدنس <span class="arrow" aria-hidden="true">↗</span></span><small>كوتا، لومبوك · مسكن خاص</small>
+  </a></div>
+  </section>
+  <section class="pad" id="studio"><img src="/assets/room1.webp" alt="الشرفة" loading="lazy">
+    <div><div class="eyebrow">الاستوديو</div><h2>من طبيعة<br>المكان <i>نبدأ.</i></h2>
+    <p>في سينارا، نصمم المنازل والفلل والنُزل الصغيرة في أنحاء إندونيسيا. ننطلق من طبيعة الأرض وتفاصيل حياتكم اليومية.</p><p>يبدأ كل مشروع بجولة في الموقع. نتتبع ظلال العصر، ونصغي إلى خرير الماء، ونحدد الأشجار التي ستبقى.</p><a class="link" href="/ar/studio/">تعرّفوا على الاستوديو <span class="arrow" aria-hidden="true">↗</span></a></div>
+  </section>
+  <section id="journal" class="pad"><h2>ملاحظات <i>من الموقع</i></h2>
+    <details><summary>غرفة تحتفي بالمطر</summary><p>تحمي مظلة فيلا أرونا غرفة المعيشة. وخلف الشرفة يرسم المطر خطاً متحركاً بين الأرضية الخشبية والمسبح.</p></details><details><summary>ما تؤطره النافذة</summary><p>تؤطر عوارض كانوبي هاوس حافة الغابة. وحين تقف تظهر سلسلة تلال أبعد من خلف الضباب.</p></details>
+  </section>
+</main>
+<footer><a class="logo" href="/ar/">SENARA</a><span>العمارة والتصميم الداخلي · إندونيسيا</span><a class="link" href="/ar/contact/">تواصل معنا</a><button type="button" class="link" data-brief>ابدأ مشروعك<span class="arrow" aria-hidden="true">↗</span></button></footer>
+<dialog id="modal" class="brief" aria-labelledby="brief-title"><button type="button" id="close" aria-label="إغلاق">×</button><div id="content"></div></dialog>
+</body></html>
